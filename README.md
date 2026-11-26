@@ -1,2 +1,2 @@
 # codex.demo
-author:- riya sharma
+author:- riya (sharma)
